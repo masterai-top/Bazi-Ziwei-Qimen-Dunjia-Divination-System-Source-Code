@@ -109,6 +109,6 @@ cd Bazi-Ziwei-Qimen-Dunjia-Divination-System-Source-Code
 项目面向传统文化研究和软件开发，不构成医疗、法律、投资或其他专业建议。生产使用前还需完成算法校验、隐私保护、安全测试和合规审查。
 
 ## 联系
-
+  有需要源码或对周易占卜占星感兴趣的可以联系；
 - Telegram：`@xuzongbin001`
 - Email：`masterai918@gmail.com`
