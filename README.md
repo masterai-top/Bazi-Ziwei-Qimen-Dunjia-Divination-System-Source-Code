@@ -74,7 +74,7 @@
 
 | 八字排盘 | 五行分析 | 流年运势 |
 | --- | --- | --- |
-| ![四柱八字排盘源码产品界面](Screenshots/baizhipaipan.png) | ![八字五行分析系统界面](Screenshots/wuxing.png) | ![八字流年运势排盘界面](Screenshots/liunian.png) |
+| ![四柱八字排盘源码产品界面](Screenshots/wujibazi.png.png) | ![八字五行分析系统界面](Screenshots/3333.png) | ![八字流年运势排盘界面](Screenshots/liunian.png) |
 
 | 大六壬排盘 | 七政四余排盘 | 周易综合排盘 |
 | --- | --- | --- |
