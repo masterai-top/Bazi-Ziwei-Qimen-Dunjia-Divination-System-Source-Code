@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 八字排盘源码与周易易经排盘系统 - 大六壬、七政四余、紫微斗数、奇门遁甲
+# 八字排盘源码与周易易经排盘系统 - 大六壬、七政四余、紫微斗数、奇门遁甲、四柱八字、神煞、刑冲
 
 [![Frontend](https://img.shields.io/badge/frontend-HTML%20%2F%20JavaScript-e34f26)](index.html)
 [![Java](https://img.shields.io/badge/integration-Java-007396)](UserService.java)
